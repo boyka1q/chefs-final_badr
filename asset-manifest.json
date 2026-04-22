@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/chefs-final_badr/static/css/main.cfef0bce.css",
+    "main.js": "/chefs-final_badr/static/js/main.60d5ad07.js",
+    "index.html": "/chefs-final_badr/index.html",
+    "main.cfef0bce.css.map": "/chefs-final_badr/static/css/main.cfef0bce.css.map",
+    "main.60d5ad07.js.map": "/chefs-final_badr/static/js/main.60d5ad07.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cfef0bce.css",
+    "static/js/main.60d5ad07.js"
+  ]
+}
