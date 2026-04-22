@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/chefs-final_badr/static/css/main.cfef0bce.css",
-    "main.js": "/chefs-final_badr/static/js/main.60d5ad07.js",
+    "main.js": "/chefs-final_badr/static/js/main.01e0e10a.js",
     "index.html": "/chefs-final_badr/index.html",
     "main.cfef0bce.css.map": "/chefs-final_badr/static/css/main.cfef0bce.css.map",
-    "main.60d5ad07.js.map": "/chefs-final_badr/static/js/main.60d5ad07.js.map"
+    "main.01e0e10a.js.map": "/chefs-final_badr/static/js/main.01e0e10a.js.map"
   },
   "entrypoints": [
     "static/css/main.cfef0bce.css",
-    "static/js/main.60d5ad07.js"
+    "static/js/main.01e0e10a.js"
   ]
 }
