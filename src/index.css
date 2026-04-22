@@ -1,0 +1,422 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8f8;
+  color: #333;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #c0392b;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  box-shadow: 0 3px 12px rgba(192, 57, 43, 0.3);
+}
+
+.navbar-brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.navbar-toggle {
+  background: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  color: #fff;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  transition: border-color 0.2s;
+}
+
+.navbar-toggle:hover {
+  border-color: #fff;
+}
+
+.navbar-menu {
+  position: absolute;
+  top: 64px;
+  right: 20px;
+  background-color: #e74c3c;
+  border-radius: 10px;
+  padding: 0.5rem 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  min-width: 170px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.navbar-menu a,
+.navbar-menu button {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  padding: 0.7rem 1.2rem;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.navbar-menu a:hover,
+.navbar-menu button:hover {
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Page ===== */
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  color: #c0392b;
+  margin-bottom: 0.4rem;
+  font-weight: 800;
+}
+
+.page-subtitle {
+  color: #999;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+/* ===== Chef Grid ===== */
+.chefs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===== Chef Card ===== */
+.chef-card {
+  background: #fff;
+  border: 1px solid #f5d0cc;
+  border-top: 4px solid #c0392b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chef-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(192, 57, 43, 0.12);
+}
+
+.chef-cuisine {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: #e74c3c;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.chef-name {
+  font-size: 1.25rem;
+  color: #222;
+  font-weight: 800;
+}
+
+.chef-count {
+  font-size: 0.88rem;
+  color: #aaa;
+}
+
+.btn-primary {
+  margin-top: 0.9rem;
+  background-color: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #e74c3c;
+}
+
+/* ===== Recipe Row ===== */
+.recipe-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.recipe-num {
+  color: #ddd;
+  font-size: 0.85rem;
+  min-width: 28px;
+  padding-top: 1rem;
+  font-weight: 600;
+}
+
+/* ===== Recipe Item ===== */
+.recipe-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 1.2rem;
+  background: #fff;
+  border: 1px solid #f0e0de;
+  border-left: 3px solid #c0392b;
+  border-radius: 10px;
+  margin-bottom: 0.6rem;
+  flex: 1;
+  transition: box-shadow 0.15s;
+}
+
+.recipe-item:hover {
+  box-shadow: 0 4px 12px rgba(192, 57, 43, 0.08);
+}
+
+.recipe-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.recipe-title {
+  font-weight: 700;
+  color: #222;
+  font-size: 1rem;
+}
+
+.recipe-desc {
+  font-size: 0.85rem;
+  color: #aaa;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.btn-delete {
+  background-color: #fdecea;
+  color: #c0392b;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.15s;
+  margin-left: 1rem;
+}
+
+.btn-delete:hover {
+  background-color: #f5c6c2;
+}
+
+/* ===== My Recipes Form ===== */
+.form-box {
+  background: #fff;
+  border: 1px solid #f5d0cc;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.form-label {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: #e74c3c;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  display: block;
+  text-transform: uppercase;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.form-input {
+  flex: 1;
+  padding: 0.65rem 1rem;
+  border: 1.5px solid #eee;
+  border-radius: 8px;
+  font-size: 1rem;
+  min-width: 180px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.form-input:focus {
+  border-color: #c0392b;
+}
+
+/* ===== List Box ===== */
+.list-box {
+  background: #fff;
+  border: 1px solid #f5d0cc;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: #e74c3c;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid #f5d0cc;
+}
+
+.empty-msg {
+  color: #ccc;
+  text-align: center;
+  padding: 2.5rem 0;
+  font-size: 0.95rem;
+}
+
+/* ===== Auth ===== */
+.auth-page {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff8f8;
+}
+
+.auth-card {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(192, 57, 43, 0.1);
+  border-top: 4px solid #c0392b;
+}
+
+.auth-title {
+  color: #c0392b;
+  text-align: center;
+  margin-bottom: 0.3rem;
+  font-size: 1.9rem;
+  font-weight: 800;
+}
+
+.auth-subtitle {
+  color: #bbb;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.auth-label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: #e74c3c;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 0.6rem 0;
+  border: none;
+  border-bottom: 1.5px solid #eee;
+  outline: none;
+  font-size: 1rem;
+  background: transparent;
+  transition: border-color 0.15s;
+}
+
+.auth-input:focus {
+  border-bottom-color: #c0392b;
+}
+
+.auth-error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  margin-top: 0.8rem;
+  background: #fdecea;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+}
+
+.auth-btn {
+  width: 100%;
+  margin-top: 1.5rem;
+  background-color: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 0.85rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background-color 0.15s;
+}
+
+.auth-btn:hover {
+  background-color: #e74c3c;
+}
+
+.auth-toggle {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: 1.2rem;
+}
+
+.auth-toggle span {
+  color: #c0392b;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* ===== Back Button ===== */
+.btn-back {
+  background: none;
+  border: 1.5px solid #eee;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  color: #aaa;
+  font-size: 0.9rem;
+  transition: all 0.15s;
+}
+
+.btn-back:hover {
+  border-color: #c0392b;
+  color: #c0392b;
+}
